@@ -1,0 +1,67 @@
+Cafe Sales Data Analysis & Dashboard
+
+**Project Overview:
+
+In this project, I worked with a cafe sales dataset that initially contained raw (dirty) data. The dataset had missing values, formatting issues, and inconsistencies that needed to be cleaned before performing any analysis.
+
+The main goal of this project was to clean the data using Microsoft Excel and then build an interactive Power BI dashboard to extract meaningful business insights from the cleaned dataset.
+
+This project demonstrates my practical understanding of data cleaning, transformation, and visualization.
+
+**Dataset Information
+
+The Excel file included:
+
+>Raw (Dirty) Sales Data
+
+>Cleaned Sales Data
+
+>The raw dataset contained:
+
+>Missing values
+
+>Duplicate records
+
+>Inconsistent date formats
+
+>Irregular text entries
+
+After cleaning the dataset in Excel, it was structured properly for further analysis and visualization.
+
+**Tools & Technologies Used:
+
+>Microsoft Excel – Data cleaning and preprocessing
+
+>Microsoft Power BI – Dashboard creation and visualization
+
+**Data Cleaning Process:
+
+The following steps were performed in Excel:
+
+Removed duplicate entries
+
+Handled missing values
+
+Standardized date and text formats
+
+Corrected inconsistent category names
+
+Structured columns for proper analysis
+
+Cleaning the dataset ensured that the dashboard insights were accurate and reliable.
+
+**Dashboard Highlights
+
+The Power BI dashboard includes:
+
+>Total Sales Overview
+
+>Product-wise Sales Performance
+
+>Category-wise Revenue Analysis
+
+>Monthly Sales Trends
+
+>Interactive filters for dynamic analysis
+
+The dashboard helps in understanding sales performance, identifying trends, and making better business decisions.
